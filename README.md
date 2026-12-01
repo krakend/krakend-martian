@@ -1,6 +1,6 @@
 # KrakenD martian
 
-The `krakend-martian` package integrates the martian project into the KrakenD framework.
+The `krakend-martian` package integrates [Google martian](https://github.com/google/martian) request and response modifiers into KrakenD and the [Lura Project](https://luraproject.org/). See the [documentation](https://www.krakend.io/docs/backends/martian/).
 
 ## How to use it
 
